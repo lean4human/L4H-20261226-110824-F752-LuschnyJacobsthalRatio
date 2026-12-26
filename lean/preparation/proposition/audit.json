@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At zero the quotient is one third. The quotient update uses the recurrence only starting with the ratio at index one.",
+      "clause": "ratio",
+      "conclusion": "The quotient has the current-over-next orientation stated at line 17.",
+      "definitions": "The quotient uses a real cast of the current term divided by the next term.",
+      "dependencies": "The ratio can be checked using the recurrence and the positivity of its terms alone.",
+      "hypotheses": "Each denominator is positive by the initial list and by induction using the positive coefficients.",
+      "nonvacuity": "The next valid update from one third yields the next ratio three seventeenths.",
+      "quantifiers": "The sequence of ratios is indexed by all natural numbers and evaluated along atTop.",
+      "scope_and_credit": "The orientation and the numerical constant are Luschny's source assertion, independent of the prime question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first valid quotient recurrence step is from index one, which is a finite finite prefix issue.",
+      "clause": "direction",
+      "conclusion": "Convergence is as n grows, with the two radical expressions separately equated.",
+      "definitions": "The source phrase for n tending to infinity is represented by the natural atTop filter.",
+      "dependencies": "The real neighborhood filter provides the usual convergence meaning for the stated quotient.",
+      "hypotheses": "There is no assumption about n being prime or about an auxiliary subsequence.",
+      "nonvacuity": "The natural atTop filter is nontrivial and includes arbitrarily large indices.",
+      "quantifiers": "AtTop quantifies over every natural index beyond a cutoff depending on the error tolerance.",
+      "scope_and_credit": "The limit is a separate claim about all indices in Luschny's frozen sequence.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The other root of the fixed-point quadratic is negative and cannot be a limit of the positive ratios.",
+      "clause": "limit",
+      "conclusion": "The center is the positive solution of r equal to the reciprocal of three plus eight r.",
+      "definitions": "The neighborhood center is the real number two divided by sqrt forty-one plus three.",
+      "dependencies": "The fixed-point identity follows from the square-root identity and the recurrence, without prime assumptions.",
+      "hypotheses": "Sqrt forty-one is strictly positive, so its sum with three can be divided by.",
+      "nonvacuity": "For positive x and y the reciprocal update contracts by at most eight ninths.",
+      "quantifiers": "There is one specified positive limit for the entire indexed sequence rather than an existential constant.",
+      "scope_and_credit": "The constant appears in the original entry and is not inferred from the finite table.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The square root exceeds three, so both presentations are positive with the same orientation.",
+      "clause": "equality",
+      "conclusion": "Rationalization multiplies by sqrt forty-one minus three and uses forty-one minus nine equal to thirty-two.",
+      "definitions": "Both expressions denote reals using the positive square root of forty-one.",
+      "dependencies": "Rationalization requires only the ground square-root identity, independently of sequence behavior.",
+      "hypotheses": "The first denominator is positive and sixteen in the second expression is nonzero.",
+      "nonvacuity": "Substituting the rationalized value into eight r squared plus three r gives one.",
+      "quantifiers": "The equality of the two expressions is unconditional and is a separate conjunct.",
+      "scope_and_credit": "Line 17 explicitly gives both equivalent expressions and the target retains that detail.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "6b074541ba99bd1fb58b6db16c094bd7a5308f37007a1700bdd9888e6232bb13",
+  "repository": "lean4human/L4H-20261226-110824-F752-LuschnyJacobsthalRatio",
+  "reviewer_operation": "site-review-exIjt-Q1avSwpB1BkdA5vvyvfD-lLHlNByxzikMbs68",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Line 17 gives the current term divided by its successor as n grows unboundedly, with both radical forms. For n at least 1 the next ratio is the reciprocal of three plus eight times the current ratio. The first transition is one third to three seventeenths. The nonnegative map contracts with constant eight ninths and has the stated positive fixed point; rationalization gives the second expression. This independently checks the asserted limit and its orientation. The exact Lean target and both renderings agree. The audit covers the quotient, all indices tending to infinity, the neighborhood center and the independent equality of the two radical forms.",
+  "source_digest": "57e974d86201e3ce1e0e1b1aaf29c5c6d3773796877e694762acda167246a0a8",
+  "target_id": "proposition"
+}
