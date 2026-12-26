@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261226-110824-F752-LuschnyJacobsthalRatio",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "5e2ecb10806725d1057eaf87d6f7aaed42c2f2ee1b53e42cddeff7e910dae465",
+      "source": {
+        "revision": "6b799f0502fde4c29733c904d89fb834225bf6b1",
+        "path": "README.md",
+        "sha256": "57e974d86201e3ce1e0e1b1aaf29c5c6d3773796877e694762acda167246a0a8",
+        "authors": [
+          "Peter Luschny"
+        ],
+        "locator": "Peter Luschny, OEIS A323232, revision sixteen, line 17, the limit of the ratio of consecutive terms and the two expressions for it.",
+        "prior_credit": "Peter Luschny stated the ratio limit in the initial entry. His related triangle supplies the polynomial convention."
+      },
+      "reading": {
+        "en": {
+          "statement": "For Luschny’s scaled Jacobsthal sequence, the ratio of each term to its successor has the limit $$\\lim_{n\\to\\infty}\\frac{a(n)}{a(n+1)}=\\frac{2}{\\sqrt{41}+3}=\\frac{\\sqrt{41}-3}{16}.$$",
+          "title": "Limit of consecutive term ratios in Luschny’s scaled Jacobsthal sequence",
+          "value": "The limit describes growth along the entire sequence, including composite indices. Its orientation matters because reversing the quotient gives a different constant."
+        },
+        "zh": {
+          "statement": "对 Luschny 的缩放雅各布斯塔尔数列，每项与后一项之比满足 $$\\lim_{n\\to\\infty}\\frac{a(n)}{a(n+1)}=\\frac{2}{\\sqrt{41}+3}=\\frac{\\sqrt{41}-3}{16}.$$",
+          "title": "Luschny 的缩放雅各布斯塔尔数列中前一项与后一项之比的极限",
+          "value": "极限刻画整个数列的增长，也包含合数下标。前项除以后项的顺序很重要，反过来会得到另一个常数。"
+        }
+      }
+    }
+  }
 }
