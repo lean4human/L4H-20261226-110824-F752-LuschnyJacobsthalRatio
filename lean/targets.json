@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "5e2ecb10806725d1057eaf87d6f7aaed42c2f2ee1b53e42cddeff7e910dae465",
-      "source": {
-        "revision": "6b799f0502fde4c29733c904d89fb834225bf6b1",
-        "path": "README.md",
-        "sha256": "57e974d86201e3ce1e0e1b1aaf29c5c6d3773796877e694762acda167246a0a8",
-        "authors": [
-          "Peter Luschny"
-        ],
-        "locator": "Peter Luschny, OEIS A323232, revision sixteen, line 17, the limit of the ratio of consecutive terms and the two expressions for it.",
-        "prior_credit": "Peter Luschny stated the ratio limit in the initial entry. His related triangle supplies the polynomial convention."
-      },
       "reading": {
         "en": {
           "statement": "For Luschny’s scaled Jacobsthal sequence, the ratio of each term to its successor has the limit $$\\lim_{n\\to\\infty}\\frac{a(n)}{a(n+1)}=\\frac{2}{\\sqrt{41}+3}=\\frac{\\sqrt{41}-3}{16}.$$",
@@ -35,7 +23,43 @@
           "title": "Luschny 的缩放雅各布斯塔尔数列中前一项与后一项之比的极限",
           "value": "极限刻画整个数列的增长，也包含合数下标。前项除以后项的顺序很重要，反过来会得到另一个常数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The ratio is earlier over later, starting at zero. All three seeds are positive and the recurrence preserves positivity. The square root is the positive real one.",
+        "correspondence": {
+          "conclusion": "The real ratios tend to the stated first expression, and that number equals the second expression.",
+          "correspondence": "The natural number recursion uses the three given initial terms and applies the recurrence starting at three. Both terms are cast to real numbers before division. The filter at infinity covers all natural indices, and the conjunction retains the second radical expression.",
+          "definitions": "A natural number sequence indexed from zero with three seeds and a second order recurrence starting at index three. The Jacobsthal polynomials follow the nonstandard convention specified by Luschny.",
+          "hypotheses": "Set $a(0)=1$, $a(1)=3$ and $a(2)=9$. For every integer $n\\ge3$ set $a(n)=3a(n-1)+8a(n-2)$. This is $2^nJ(n,1/2)$ in the convention of A322942, where $J(n,x)=(1+x)^n$ for $0\\le n\\le2$ and $J(n,x)=(1+x)J(n-1,x)+2J(n-2,x)$ for $n\\ge3$.",
+          "reviewer": "site-review-exIjt-Q1avSwpB1BkdA5vvyvfD-lLHlNByxzikMbs68",
+          "scope": "The ratio is earlier over later, starting at zero. All three seeds are positive and the recurrence preserves positivity. The square root is the positive real one.",
+          "source_statement": "For Luschny’s scaled Jacobsthal sequence, the ratio of each term to its successor has the limit $$\\lim_{n\\to\\infty}\\frac{a(n)}{a(n+1)}=\\frac{2}{\\sqrt{41}+3}=\\frac{\\sqrt{41}-3}{16}.$$"
+        },
+        "dependencies": "Natural number recursion, real division, the real square root and convergence at infinity.",
+        "domains": "A natural number sequence indexed from zero with three seeds and a second order recurrence starting at index three. The Jacobsthal polynomials follow the nonstandard convention specified by Luschny.",
+        "evidence": {
+          "audit_sha256": "12e007dac4cef22bed60638e988bd40009d7cd17cb9709dad9c3f0d898ba6e3e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "6b074541ba99bd1fb58b6db16c094bd7a5308f37007a1700bdd9888e6232bb13"
+        },
+        "nonvacuity": "The initial ratio is one third. Every successor is positive so all ratios exist.",
+        "preparer": "site-publication-6b799f0502fde4c29733c904d89fb834225bf6b1",
+        "reviewer": "site-review-exIjt-Q1avSwpB1BkdA5vvyvfD-lLHlNByxzikMbs68",
+        "source_sha256": "57e974d86201e3ce1e0e1b1aaf29c5c6d3773796877e694762acda167246a0a8",
+        "target_digest": "5e2ecb10806725d1057eaf87d6f7aaed42c2f2ee1b53e42cddeff7e910dae465"
+      },
+      "source": {
+        "authors": [
+          "Peter Luschny"
+        ],
+        "locator": "Peter Luschny, OEIS A323232, revision sixteen, line 17, the limit of the ratio of consecutive terms and the two expressions for it.",
+        "path": "README.md",
+        "prior_credit": "Peter Luschny stated the ratio limit in the initial entry. His related triangle supplies the polynomial convention.",
+        "revision": "6b799f0502fde4c29733c904d89fb834225bf6b1",
+        "sha256": "57e974d86201e3ce1e0e1b1aaf29c5c6d3773796877e694762acda167246a0a8"
+      },
+      "state": "ready",
+      "target_digest": "5e2ecb10806725d1057eaf87d6f7aaed42c2f2ee1b53e42cddeff7e910dae465"
     }
   }
 }
